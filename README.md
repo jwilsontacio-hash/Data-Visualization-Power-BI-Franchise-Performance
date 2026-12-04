@@ -10,11 +10,9 @@ Open `DATA_VISUALIZATION.pbix` in Power BI Desktop to try it out. Every page has
 
 The data comes from the Kaggle dataset [Philippine Coffee Franchise Sales & ROI 2022-2026](https://www.kaggle.com/datasets/xkiritsugu/philippine-coffee-milk-tea-franchise-sales).
 
-**It is simulated data, not real company records.** Real franchise data is very hard to get because of data privacy concerns and because businesses don't want to share numbers their competitors could use. So I went with a simulated dataset instead, since this project is about practicing visualization and not about reporting on a real business.
+**It is simulated data, not real company records.** Real franchise data would be very difficult to get because of data privacy concerns and because businesses don't want to share numbers their competitors could use. So, I went with a simulated dataset instead, since this project is about practicing visualization.
 
 Even though it's simulated, it still has patterns you see in real data: busy and slow hours through the week, seasonal ups and downs in revenue, one branch that keeps losing money, and gaps in fee payments. That made it good material to practice on.
-
-Please don't treat any of the numbers here as real business results.
 
 ## Pages
 
