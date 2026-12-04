@@ -16,27 +16,27 @@ Even though it's simulated, it still has patterns you see in real data: busy and
 
 ## Pages
 
-**Franchise Performance**
+**1. Franchise Performance**
 Revenue, ROI, transactions and net profit for each branch, plus how revenue and ROI changed month by month.
 
 ![Franchise Performance](images/1.%20franchise-performance.png)
 
-**Expenses and Investments**
+**2. Expenses and Investments**
 How much was invested per branch and what it went to (equipment, store build-out, franchise fee, etc.), and how expenses grew over time.
 
 ![Expenses and Investments](images/2.%20expenses-investments.png)
 
-**Sales and Products**
+**3. Sales and Products**
 Sales by product category and by item, void rate per branch, and a weekday/hour heatmap showing when the shops are busiest.
 
 ![Sales and Products](images/3.%20sales-products.png)
 
-**Franchise Fees**
+**4. Franchise Fees**
 Royalty, marketing fund, one-off and late fees paid by each branch, the royalty gap per branch, and the latest payments.
 
 ![Franchise Fees](images/4.%20franchise-fees.png)
 
-**Alerts**
+**5. Alerts**
 Flags a branch when its ROI stays under 5% for 2 months in a row. Right now only Davao Matina Community Store is flagged.
 
 ![Alerts](images/5.%20alerts.png)
